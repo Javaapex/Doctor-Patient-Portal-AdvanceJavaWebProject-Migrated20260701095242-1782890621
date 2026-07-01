@@ -1,0 +1,218 @@
+{
+  "strategy": "template_rendered_from_project_profile",
+  "planning": {
+    "mode": "deterministic_profile_plus_llm",
+    "llmEnhanced": true,
+    "schemaVersion": "functional-test-plan.v1",
+    "message": "Generated from static project analysis and stable templates. LLM enhancement can add richer user-flow actions when enabled.",
+    "llmProvider": "groq",
+    "llmAddedTests": 16,
+    "llmMessage": "LLM supplied valid structured functional tests that were merged into stable templates."
+  },
+  "tests": [
+    {
+      "name": "UI route /admin/doctor.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/admin/doctor.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "failed"
+    },
+    {
+      "name": "UI route /admin/edit_doctor.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/admin/edit_doctor.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /admin/index.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/admin/index.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /admin/patient.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/admin/patient.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /admin/view_doctor.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/admin/view_doctor.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /admin_login.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/admin_login.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /change_password.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/change_password.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /doctor/comment.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/doctor/comment.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /doctor/edit_profile.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/doctor/edit_profile.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "failed"
+    },
+    {
+      "name": "UI route /doctor/index.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/doctor/index.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /doctor/patient.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/doctor/patient.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /doctor_login.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/doctor_login.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /index.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/index.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /signup.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/signup.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /user_appointment.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/user_appointment.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /user_login.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/user_login.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /view_appointment.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/view_appointment.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "failed"
+    }
+  ]
+}
